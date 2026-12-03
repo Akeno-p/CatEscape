@@ -6,7 +6,7 @@ public class ArrowController : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        player = GameObject.Find("rakko_0");
+        player = GameObject.Find("cat_0");
     }
 
     // Update is called once per frame
